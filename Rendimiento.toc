@@ -1,0 +1,7 @@
+## Interface: 30300
+## Titulo: Rendimiento
+## Notas: Monitoriza FPS, latencia, paquetes y memoria de addons en una ventana pequeña.
+## Autor: Txarly
+## Version: 1.5
+## SavedVariables: RendimientoPerfiles, RendimientoConfig
+Rendimiento.lua
